@@ -38,7 +38,7 @@ We connect the lasers to the raspberry pi, we use this because the raspberry pi 
 The light receivers are connected to the ESP8266 because they only require 3.3V.
 The data will be send to the ESP8266.
 
-
+[[images/unknown.png]]
 
 Connect the RGB LEDs to the ESP8266.
 In order to connect them properly we will need to use some resistors, we use a 300Ω and a 150Ω one. Connect the R, G and B wires to the GPIO on the ESP8266 so we can give them the correct value later. 
